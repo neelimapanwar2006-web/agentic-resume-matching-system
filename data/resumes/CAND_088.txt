@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_088
+Name: Isha Mehta
+Target Role: Data Engineer
+
+# Professional Summary
+Data Engineer with 4 years of professional experience.
+
+# Technical Skills
+Python, AWS, Airflow, Kafka, ETL, SQL, Snowflake, Azure, Apache Spark
+
+# Work Experience
+Data Engineer at Fictional Tech Company 10
+Total professional experience: 4 years.
+
+# Education
+B.Sc Computer Science
+
+# Projects
+- Developed a prototype using Python.
+- Implemented application features using AWS.
+- Tested and documented solutions using Airflow.
+
+# Certifications
+- Synthetic training credential in Python

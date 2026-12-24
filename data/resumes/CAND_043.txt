@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_043
+Name: Ananya Gupta
+Target Role: Full Stack Developer
+
+# Professional Summary
+Full Stack Developer with 1 years of professional experience.
+
+# Technical Skills
+PostgreSQL, Python, Docker, JavaScript, React, REST API, Django, TypeScript, MongoDB
+
+# Work Experience
+Full Stack Developer at Fictional Tech Company 11
+Total professional experience: 1 years.
+
+# Education
+Master of Computer Applications
+
+# Projects
+- Developed a prototype using PostgreSQL.
+- Implemented application features using Python.
+- Tested and documented solutions using Docker.
+
+# Certifications
+- Synthetic training credential in PostgreSQL

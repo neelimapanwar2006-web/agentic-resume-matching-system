@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_009
+Name: Mira Mehta
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 4 years of professional experience.
+
+# Technical Skills
+REST API, CSS, Next.js, Redux, Git, Jest, HTML, React, TypeScript, JavaScript
+
+# Work Experience
+Frontend Developer at Fictional Tech Company 2
+Total professional experience: 4 years.
+
+# Education
+B.Tech Information Technology
+
+# Projects
+- Developed a prototype using REST API.
+- Implemented application features using CSS.
+- Tested and documented solutions using Next.js.
+
+# Certifications
+- Synthetic training credential in REST API

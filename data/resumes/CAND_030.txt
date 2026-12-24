@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_030
+Name: Ananya Das
+Target Role: Backend Developer
+
+# Professional Summary
+Backend Developer with 4 years of professional experience.
+
+# Technical Skills
+AWS, Python, PostgreSQL, FastAPI, Django, Flask, Docker
+
+# Work Experience
+Backend Developer at Fictional Tech Company 15
+Total professional experience: 4 years.
+
+# Education
+Master of Computer Applications
+
+# Projects
+- Developed a prototype using AWS.
+- Implemented application features using Python.
+- Tested and documented solutions using PostgreSQL.
+
+# Certifications
+- Synthetic training credential in AWS

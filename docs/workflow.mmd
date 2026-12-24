@@ -1,0 +1,51 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	detect_intent(detect_intent)
+	parse_jd(parse_jd)
+	extract_requirements(extract_requirements)
+	search_resumes(search_resumes)
+	rank_candidates(rank_candidates)
+	generate_report(generate_report)
+	human_feedback(human_feedback)
+	refine_requirements(refine_requirements)
+	compare_candidates(compare_candidates)
+	explain_ranking(explain_ranking)
+	interview_questions(interview_questions)
+	approve_shortlist(approve_shortlist)
+	general_query(general_query)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> detect_intent;
+	detect_intent -. &nbsp;end&nbsp; .-> __end__;
+	detect_intent -.-> approve_shortlist;
+	detect_intent -.-> compare_candidates;
+	detect_intent -.-> explain_ranking;
+	detect_intent -.-> general_query;
+	detect_intent -.-> interview_questions;
+	detect_intent -.-> parse_jd;
+	detect_intent -.-> refine_requirements;
+	extract_requirements -. &nbsp;end&nbsp; .-> __end__;
+	extract_requirements -. &nbsp;continue&nbsp; .-> search_resumes;
+	generate_report -. &nbsp;end&nbsp; .-> __end__;
+	generate_report -. &nbsp;continue&nbsp; .-> human_feedback;
+	parse_jd -. &nbsp;end&nbsp; .-> __end__;
+	parse_jd -. &nbsp;continue&nbsp; .-> extract_requirements;
+	rank_candidates -. &nbsp;end&nbsp; .-> __end__;
+	rank_candidates -. &nbsp;continue&nbsp; .-> generate_report;
+	refine_requirements -. &nbsp;end&nbsp; .-> __end__;
+	refine_requirements -.-> search_resumes;
+	search_resumes -. &nbsp;end&nbsp; .-> __end__;
+	search_resumes -. &nbsp;continue&nbsp; .-> rank_candidates;
+	approve_shortlist --> __end__;
+	compare_candidates --> __end__;
+	explain_ranking --> __end__;
+	general_query --> __end__;
+	human_feedback --> __end__;
+	interview_questions --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

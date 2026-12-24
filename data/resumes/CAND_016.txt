@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_016
+Name: Arjun Mehta
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 2 years of professional experience.
+
+# Technical Skills
+JavaScript, Git, TypeScript, REST API, Next.js, CSS
+
+# Work Experience
+Frontend Developer at Fictional Tech Company 11
+Total professional experience: 2 years.
+
+# Education
+B.Tech Information Technology
+
+# Projects
+- Developed a prototype using JavaScript.
+- Implemented application features using Git.
+- Tested and documented solutions using TypeScript.
+
+# Certifications
+- Synthetic training credential in JavaScript

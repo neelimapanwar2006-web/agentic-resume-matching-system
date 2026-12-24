@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_029
+Name: Rahul Kapoor
+Target Role: Backend Developer
+
+# Professional Summary
+Backend Developer with 5 years of professional experience.
+
+# Technical Skills
+PostgreSQL, AWS, FastAPI, Django, Flask, REST API, Docker
+
+# Work Experience
+Backend Developer at Fictional Tech Company 19
+Total professional experience: 5 years.
+
+# Education
+B.Sc Computer Science
+
+# Projects
+- Developed a prototype using PostgreSQL.
+- Implemented application features using AWS.
+- Tested and documented solutions using FastAPI.
+
+# Certifications
+- Synthetic training credential in PostgreSQL

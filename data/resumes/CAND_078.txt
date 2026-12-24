@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_078
+Name: Isha Shah
+Target Role: Data Scientist
+
+# Professional Summary
+Data Scientist with 11 years of professional experience.
+
+# Technical Skills
+SQL, Scikit-learn, XGBoost, Pandas, Machine Learning
+
+# Work Experience
+Data Scientist at Fictional Tech Company 1
+Total professional experience: 11 years.
+
+# Education
+M.Tech Computer Science
+
+# Projects
+- Developed a prototype using SQL.
+- Implemented application features using Scikit-learn.
+- Tested and documented solutions using XGBoost.
+
+# Certifications
+- Synthetic training credential in SQL

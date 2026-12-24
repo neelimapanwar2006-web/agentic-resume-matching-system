@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_007
+Name: Aarav Shah
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 7 years of professional experience.
+
+# Technical Skills
+JavaScript, REST API, Git, React, Redux
+
+# Work Experience
+Frontend Developer at Fictional Tech Company 1
+Total professional experience: 7 years.
+
+# Education
+B.Sc Computer Science
+
+# Projects
+- Developed a prototype using JavaScript.
+- Implemented application features using REST API.
+- Tested and documented solutions using Git.
+
+# Certifications
+- Synthetic training credential in JavaScript

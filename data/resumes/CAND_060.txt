@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_060
+Name: Kabir Patel
+Target Role: AI/ML Engineer
+
+# Professional Summary
+AI/ML Engineer with 2 years of professional experience.
+
+# Technical Skills
+LangChain, LLM, Machine Learning, RAG
+
+# Work Experience
+AI/ML Engineer at Fictional Tech Company 13
+Total professional experience: 2 years.
+
+# Education
+B.Tech Computer Science
+
+# Projects
+- Developed a prototype using LangChain.
+- Implemented application features using LLM.
+- Tested and documented solutions using Machine Learning.
+
+# Certifications
+- Synthetic training credential in LangChain

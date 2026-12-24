@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_073
+Name: Priya Kapoor
+Target Role: Data Scientist
+
+# Professional Summary
+Data Scientist with 1 years of professional experience.
+
+# Technical Skills
+XGBoost, Machine Learning, Python, Statistics, Scikit-learn, NumPy, Tableau, Power BI, Pandas, SQL
+
+# Work Experience
+Data Scientist at Fictional Tech Company 16
+Total professional experience: 1 years.
+
+# Education
+B.Sc Computer Science
+
+# Projects
+- Developed a prototype using XGBoost.
+- Implemented application features using Machine Learning.
+- Tested and documented solutions using Python.
+
+# Certifications
+- Synthetic training credential in XGBoost

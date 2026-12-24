@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_004
+Name: Aarav Gupta
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 3 years of professional experience.
+
+# Technical Skills
+JavaScript, Next.js, Redux, HTML
+
+# Work Experience
+Frontend Developer at Fictional Tech Company 15
+Total professional experience: 3 years.
+
+# Education
+Master of Computer Applications
+
+# Projects
+- Developed a prototype using JavaScript.
+- Implemented application features using Next.js.
+- Tested and documented solutions using Redux.
+
+# Certifications
+- Synthetic training credential in JavaScript

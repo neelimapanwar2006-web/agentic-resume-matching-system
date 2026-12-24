@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_064
+Name: Kabir Kapoor
+Target Role: AI/ML Engineer
+
+# Professional Summary
+AI/ML Engineer with 9 years of professional experience.
+
+# Technical Skills
+Machine Learning, TensorFlow, FAISS, PyTorch, LangGraph, Python, FastAPI, LangChain, RAG
+
+# Work Experience
+AI/ML Engineer at Fictional Tech Company 3
+Total professional experience: 9 years.
+
+# Education
+B.Sc Computer Science
+
+# Projects
+- Developed a prototype using Machine Learning.
+- Implemented application features using TensorFlow.
+- Tested and documented solutions using FAISS.
+
+# Certifications
+- Synthetic training credential in Machine Learning

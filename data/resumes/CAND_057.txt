@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_057
+Name: Priya Singh
+Target Role: AI/ML Engineer
+
+# Professional Summary
+AI/ML Engineer with 12 years of professional experience.
+
+# Technical Skills
+PyTorch, TensorFlow, FAISS, LangGraph, LLM, FastAPI, LangChain, Python, RAG
+
+# Work Experience
+AI/ML Engineer at Fictional Tech Company 8
+Total professional experience: 12 years.
+
+# Education
+M.Tech Computer Science
+
+# Projects
+- Developed a prototype using PyTorch.
+- Implemented application features using TensorFlow.
+- Tested and documented solutions using FAISS.
+
+# Certifications
+- Synthetic training credential in PyTorch

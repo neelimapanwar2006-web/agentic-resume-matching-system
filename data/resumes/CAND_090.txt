@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_090
+Name: Kabir Gupta
+Target Role: Data Engineer
+
+# Professional Summary
+Data Engineer with 9 years of professional experience.
+
+# Technical Skills
+Snowflake, Airflow, ETL, Python, Kafka, Databricks
+
+# Work Experience
+Data Engineer at Fictional Tech Company 1
+Total professional experience: 9 years.
+
+# Education
+M.Tech Computer Science
+
+# Projects
+- Developed a prototype using Snowflake.
+- Implemented application features using Airflow.
+- Tested and documented solutions using ETL.
+
+# Certifications
+- Synthetic training credential in Snowflake

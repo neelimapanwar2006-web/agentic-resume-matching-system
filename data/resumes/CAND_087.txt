@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_087
+Name: Priya Rao
+Target Role: Data Engineer
+
+# Professional Summary
+Data Engineer with 1 years of professional experience.
+
+# Technical Skills
+Azure, Databricks, AWS, Airflow, SQL, Kafka, ETL, Apache Spark
+
+# Work Experience
+Data Engineer at Fictional Tech Company 15
+Total professional experience: 1 years.
+
+# Education
+M.Tech Computer Science
+
+# Projects
+- Developed a prototype using Azure.
+- Implemented application features using Databricks.
+- Tested and documented solutions using AWS.
+
+# Certifications
+- Synthetic training credential in Azure

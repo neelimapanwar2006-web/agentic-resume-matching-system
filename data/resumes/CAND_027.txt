@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_027
+Name: Rahul Das
+Target Role: Backend Developer
+
+# Professional Summary
+Backend Developer with 4 years of professional experience.
+
+# Technical Skills
+Docker, Python, Flask, FastAPI
+
+# Work Experience
+Backend Developer at Fictional Tech Company 3
+Total professional experience: 4 years.
+
+# Education
+Master of Computer Applications
+
+# Projects
+- Developed a prototype using Docker.
+- Implemented application features using Python.
+- Tested and documented solutions using Flask.
+
+# Certifications
+- Synthetic training credential in Docker

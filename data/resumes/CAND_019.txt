@@ -1,0 +1,25 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_019
+Name: Isha Verma
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 0 years of professional experience.
+
+# Technical Skills
+JavaScript, TypeScript, React, Next.js
+
+# Work Experience
+Entry-level candidate with academic project experience.
+
+# Education
+M.Tech Computer Science
+
+# Projects
+- Developed a prototype using JavaScript.
+- Implemented application features using TypeScript.
+- Tested and documented solutions using React.
+
+# Certifications
+- Synthetic training credential in JavaScript

@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_008
+Name: Isha Sharma
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 1 years of professional experience.
+
+# Technical Skills
+HTML, TypeScript, Next.js, Git, REST API, JavaScript, Redux, React, Jest, CSS
+
+# Work Experience
+Frontend Developer at Fictional Tech Company 13
+Total professional experience: 1 years.
+
+# Education
+B.Tech Computer Science
+
+# Projects
+- Developed a prototype using HTML.
+- Implemented application features using TypeScript.
+- Tested and documented solutions using Next.js.
+
+# Certifications
+- Synthetic training credential in HTML

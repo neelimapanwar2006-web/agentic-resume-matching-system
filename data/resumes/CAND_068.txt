@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_068
+Name: Arjun Das
+Target Role: AI/ML Engineer
+
+# Professional Summary
+AI/ML Engineer with 11 years of professional experience.
+
+# Technical Skills
+FastAPI, LangChain, LLM, Python, TensorFlow, PyTorch, LangGraph, Machine Learning, FAISS, RAG
+
+# Work Experience
+AI/ML Engineer at Fictional Tech Company 20
+Total professional experience: 11 years.
+
+# Education
+B.Tech Computer Science
+
+# Projects
+- Developed a prototype using FastAPI.
+- Implemented application features using LangChain.
+- Tested and documented solutions using LLM.
+
+# Certifications
+- Synthetic training credential in FastAPI

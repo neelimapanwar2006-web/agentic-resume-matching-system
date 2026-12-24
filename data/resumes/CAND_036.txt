@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_036
+Name: Arjun Rao
+Target Role: Backend Developer
+
+# Professional Summary
+Backend Developer with 10 years of professional experience.
+
+# Technical Skills
+AWS, REST API, Redis, PostgreSQL, Git, Docker, Flask, FastAPI
+
+# Work Experience
+Backend Developer at Fictional Tech Company 6
+Total professional experience: 10 years.
+
+# Education
+Master of Computer Applications
+
+# Projects
+- Developed a prototype using AWS.
+- Implemented application features using REST API.
+- Tested and documented solutions using Redis.
+
+# Certifications
+- Synthetic training credential in AWS

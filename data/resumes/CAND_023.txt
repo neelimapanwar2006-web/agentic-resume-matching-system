@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_023
+Name: Ananya Patel
+Target Role: Backend Developer
+
+# Professional Summary
+Backend Developer with 6 years of professional experience.
+
+# Technical Skills
+Python, Redis, Flask, Django, AWS, FastAPI, PostgreSQL, Git, REST API, Docker
+
+# Work Experience
+Backend Developer at Fictional Tech Company 7
+Total professional experience: 6 years.
+
+# Education
+M.Sc Data Science
+
+# Projects
+- Developed a prototype using Python.
+- Implemented application features using Redis.
+- Tested and documented solutions using Flask.
+
+# Certifications
+- Synthetic training credential in Python

@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_070
+Name: Rohan Sharma
+Target Role: AI/ML Engineer
+
+# Professional Summary
+AI/ML Engineer with 9 years of professional experience.
+
+# Technical Skills
+PyTorch, LLM, FAISS, FastAPI
+
+# Work Experience
+AI/ML Engineer at Fictional Tech Company 19
+Total professional experience: 9 years.
+
+# Education
+B.Tech Information Technology
+
+# Projects
+- Developed a prototype using PyTorch.
+- Implemented application features using LLM.
+- Tested and documented solutions using FAISS.
+
+# Certifications
+- Synthetic training credential in PyTorch

@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_074
+Name: Neha Das
+Target Role: Data Scientist
+
+# Professional Summary
+Data Scientist with 10 years of professional experience.
+
+# Technical Skills
+Python, NumPy, Scikit-learn, Power BI, SQL, Pandas, Machine Learning
+
+# Work Experience
+Data Scientist at Fictional Tech Company 16
+Total professional experience: 10 years.
+
+# Education
+M.Sc Data Science
+
+# Projects
+- Developed a prototype using Python.
+- Implemented application features using NumPy.
+- Tested and documented solutions using Scikit-learn.
+
+# Certifications
+- Synthetic training credential in Python

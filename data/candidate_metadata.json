@@ -1,0 +1,2706 @@
+[
+    {
+        "candidate_id": "CAND_001",
+        "name": "Arjun Patel",
+        "role": "Frontend Developer",
+        "experience_years": 7,
+        "skills": [
+            "REST API",
+            "JavaScript",
+            "HTML",
+            "Jest",
+            "React",
+            "TypeScript",
+            "Redux",
+            "CSS"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using REST API.",
+            "Implemented application features using JavaScript.",
+            "Tested and documented solutions using HTML."
+        ],
+        "certifications": [
+            "Synthetic training credential in REST API"
+        ],
+        "synthetic": true,
+        "filename": "CAND_001.pdf"
+    },
+    {
+        "candidate_id": "CAND_002",
+        "name": "Arjun Shah",
+        "role": "Frontend Developer",
+        "experience_years": 9,
+        "skills": [
+            "React",
+            "JavaScript",
+            "Git",
+            "Jest",
+            "REST API"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 11",
+        "projects": [
+            "Developed a prototype using React.",
+            "Implemented application features using JavaScript.",
+            "Tested and documented solutions using Git."
+        ],
+        "certifications": [
+            "Synthetic training credential in React"
+        ],
+        "synthetic": true,
+        "filename": "CAND_002.txt"
+    },
+    {
+        "candidate_id": "CAND_003",
+        "name": "Neha Shah",
+        "role": "Frontend Developer",
+        "experience_years": 1,
+        "skills": [
+            "HTML",
+            "CSS",
+            "REST API",
+            "JavaScript",
+            "Jest",
+            "Next.js",
+            "Git",
+            "React"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 14",
+        "projects": [
+            "Developed a prototype using HTML.",
+            "Implemented application features using CSS.",
+            "Tested and documented solutions using REST API."
+        ],
+        "certifications": [
+            "Synthetic training credential in HTML"
+        ],
+        "synthetic": true,
+        "filename": "CAND_003.txt"
+    },
+    {
+        "candidate_id": "CAND_004",
+        "name": "Aarav Gupta",
+        "role": "Frontend Developer",
+        "experience_years": 3,
+        "skills": [
+            "JavaScript",
+            "Next.js",
+            "Redux",
+            "HTML"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 15",
+        "projects": [
+            "Developed a prototype using JavaScript.",
+            "Implemented application features using Next.js.",
+            "Tested and documented solutions using Redux."
+        ],
+        "certifications": [
+            "Synthetic training credential in JavaScript"
+        ],
+        "synthetic": true,
+        "filename": "CAND_004.txt"
+    },
+    {
+        "candidate_id": "CAND_005",
+        "name": "Kabir Mehta",
+        "role": "Frontend Developer",
+        "experience_years": 11,
+        "skills": [
+            "JavaScript",
+            "React",
+            "Next.js",
+            "Redux"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 4",
+        "projects": [
+            "Developed a prototype using JavaScript.",
+            "Implemented application features using React.",
+            "Tested and documented solutions using Next.js."
+        ],
+        "certifications": [
+            "Synthetic training credential in JavaScript"
+        ],
+        "synthetic": true,
+        "filename": "CAND_005.pdf"
+    },
+    {
+        "candidate_id": "CAND_006",
+        "name": "Priya Sharma",
+        "role": "Frontend Developer",
+        "experience_years": 3,
+        "skills": [
+            "HTML",
+            "Jest",
+            "REST API",
+            "JavaScript",
+            "Git"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 9",
+        "projects": [
+            "Developed a prototype using HTML.",
+            "Implemented application features using Jest.",
+            "Tested and documented solutions using REST API."
+        ],
+        "certifications": [
+            "Synthetic training credential in HTML"
+        ],
+        "synthetic": true,
+        "filename": "CAND_006.txt"
+    },
+    {
+        "candidate_id": "CAND_007",
+        "name": "Aarav Shah",
+        "role": "Frontend Developer",
+        "experience_years": 7,
+        "skills": [
+            "JavaScript",
+            "REST API",
+            "Git",
+            "React",
+            "Redux"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 1",
+        "projects": [
+            "Developed a prototype using JavaScript.",
+            "Implemented application features using REST API.",
+            "Tested and documented solutions using Git."
+        ],
+        "certifications": [
+            "Synthetic training credential in JavaScript"
+        ],
+        "synthetic": true,
+        "filename": "CAND_007.txt"
+    },
+    {
+        "candidate_id": "CAND_008",
+        "name": "Isha Sharma",
+        "role": "Frontend Developer",
+        "experience_years": 1,
+        "skills": [
+            "HTML",
+            "TypeScript",
+            "Next.js",
+            "Git",
+            "REST API",
+            "JavaScript",
+            "Redux",
+            "React",
+            "Jest",
+            "CSS"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 13",
+        "projects": [
+            "Developed a prototype using HTML.",
+            "Implemented application features using TypeScript.",
+            "Tested and documented solutions using Next.js."
+        ],
+        "certifications": [
+            "Synthetic training credential in HTML"
+        ],
+        "synthetic": true,
+        "filename": "CAND_008.txt"
+    },
+    {
+        "candidate_id": "CAND_009",
+        "name": "Mira Mehta",
+        "role": "Frontend Developer",
+        "experience_years": 4,
+        "skills": [
+            "REST API",
+            "CSS",
+            "Next.js",
+            "Redux",
+            "Git",
+            "Jest",
+            "HTML",
+            "React",
+            "TypeScript",
+            "JavaScript"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 2",
+        "projects": [
+            "Developed a prototype using REST API.",
+            "Implemented application features using CSS.",
+            "Tested and documented solutions using Next.js."
+        ],
+        "certifications": [
+            "Synthetic training credential in REST API"
+        ],
+        "synthetic": true,
+        "filename": "CAND_009.txt"
+    },
+    {
+        "candidate_id": "CAND_010",
+        "name": "Isha Singh",
+        "role": "Frontend Developer",
+        "experience_years": 9,
+        "skills": [
+            "Jest",
+            "React",
+            "Redux",
+            "Git",
+            "Next.js",
+            "CSS",
+            "HTML",
+            "TypeScript",
+            "REST API"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 17",
+        "projects": [
+            "Developed a prototype using Jest.",
+            "Implemented application features using React.",
+            "Tested and documented solutions using Redux."
+        ],
+        "certifications": [
+            "Synthetic training credential in Jest"
+        ],
+        "synthetic": true,
+        "filename": "CAND_010.pdf"
+    },
+    {
+        "candidate_id": "CAND_011",
+        "name": "Isha Das",
+        "role": "Frontend Developer",
+        "experience_years": 1,
+        "skills": [
+            "TypeScript",
+            "JavaScript",
+            "Jest",
+            "Redux",
+            "REST API",
+            "HTML",
+            "React",
+            "Git",
+            "CSS",
+            "Next.js"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 3",
+        "projects": [
+            "Developed a prototype using TypeScript.",
+            "Implemented application features using JavaScript.",
+            "Tested and documented solutions using Jest."
+        ],
+        "certifications": [
+            "Synthetic training credential in TypeScript"
+        ],
+        "synthetic": true,
+        "filename": "CAND_011.docx"
+    },
+    {
+        "candidate_id": "CAND_012",
+        "name": "Mira Sharma",
+        "role": "Frontend Developer",
+        "experience_years": 6,
+        "skills": [
+            "Git",
+            "Jest",
+            "Redux",
+            "TypeScript",
+            "JavaScript",
+            "Next.js",
+            "REST API",
+            "HTML",
+            "CSS"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 10",
+        "projects": [
+            "Developed a prototype using Git.",
+            "Implemented application features using Jest.",
+            "Tested and documented solutions using Redux."
+        ],
+        "certifications": [
+            "Synthetic training credential in Git"
+        ],
+        "synthetic": true,
+        "filename": "CAND_012.pdf"
+    },
+    {
+        "candidate_id": "CAND_013",
+        "name": "Priya Mehta",
+        "role": "Frontend Developer",
+        "experience_years": 7,
+        "skills": [
+            "JavaScript",
+            "React",
+            "REST API",
+            "CSS",
+            "Next.js",
+            "Jest"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 18",
+        "projects": [
+            "Developed a prototype using JavaScript.",
+            "Implemented application features using React.",
+            "Tested and documented solutions using REST API."
+        ],
+        "certifications": [
+            "Synthetic training credential in JavaScript"
+        ],
+        "synthetic": true,
+        "filename": "CAND_013.docx"
+    },
+    {
+        "candidate_id": "CAND_014",
+        "name": "Priya Verma",
+        "role": "Frontend Developer",
+        "experience_years": 3,
+        "skills": [
+            "CSS",
+            "TypeScript",
+            "Redux",
+            "React",
+            "JavaScript",
+            "Jest",
+            "Git",
+            "Next.js"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 18",
+        "projects": [
+            "Developed a prototype using CSS.",
+            "Implemented application features using TypeScript.",
+            "Tested and documented solutions using Redux."
+        ],
+        "certifications": [
+            "Synthetic training credential in CSS"
+        ],
+        "synthetic": true,
+        "filename": "CAND_014.pdf"
+    },
+    {
+        "candidate_id": "CAND_015",
+        "name": "Isha Patel",
+        "role": "Frontend Developer",
+        "experience_years": 11,
+        "skills": [
+            "Git",
+            "Jest",
+            "React",
+            "Redux",
+            "CSS",
+            "TypeScript"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 4",
+        "projects": [
+            "Developed a prototype using Git.",
+            "Implemented application features using Jest.",
+            "Tested and documented solutions using React."
+        ],
+        "certifications": [
+            "Synthetic training credential in Git"
+        ],
+        "synthetic": true,
+        "filename": "CAND_015.pdf"
+    },
+    {
+        "candidate_id": "CAND_016",
+        "name": "Arjun Mehta",
+        "role": "Frontend Developer",
+        "experience_years": 2,
+        "skills": [
+            "JavaScript",
+            "Git",
+            "TypeScript",
+            "REST API",
+            "Next.js",
+            "CSS"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 11",
+        "projects": [
+            "Developed a prototype using JavaScript.",
+            "Implemented application features using Git.",
+            "Tested and documented solutions using TypeScript."
+        ],
+        "certifications": [
+            "Synthetic training credential in JavaScript"
+        ],
+        "synthetic": true,
+        "filename": "CAND_016.txt"
+    },
+    {
+        "candidate_id": "CAND_017",
+        "name": "Arjun Singh",
+        "role": "Frontend Developer",
+        "experience_years": 3,
+        "skills": [
+            "CSS",
+            "Jest",
+            "REST API",
+            "TypeScript",
+            "React",
+            "Redux",
+            "HTML",
+            "JavaScript",
+            "Git"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 11",
+        "projects": [
+            "Developed a prototype using CSS.",
+            "Implemented application features using Jest.",
+            "Tested and documented solutions using REST API."
+        ],
+        "certifications": [
+            "Synthetic training credential in CSS"
+        ],
+        "synthetic": true,
+        "filename": "CAND_017.pdf"
+    },
+    {
+        "candidate_id": "CAND_018",
+        "name": "Neha Patel",
+        "role": "Frontend Developer",
+        "experience_years": 12,
+        "skills": [
+            "CSS",
+            "TypeScript",
+            "REST API",
+            "Git",
+            "Redux"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 18",
+        "projects": [
+            "Developed a prototype using CSS.",
+            "Implemented application features using TypeScript.",
+            "Tested and documented solutions using REST API."
+        ],
+        "certifications": [
+            "Synthetic training credential in CSS"
+        ],
+        "synthetic": true,
+        "filename": "CAND_018.docx"
+    },
+    {
+        "candidate_id": "CAND_019",
+        "name": "Isha Verma",
+        "role": "Frontend Developer",
+        "experience_years": 0,
+        "skills": [
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Next.js"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 19",
+        "projects": [
+            "Developed a prototype using JavaScript.",
+            "Implemented application features using TypeScript.",
+            "Tested and documented solutions using React."
+        ],
+        "certifications": [
+            "Synthetic training credential in JavaScript"
+        ],
+        "synthetic": true,
+        "filename": "CAND_019.txt"
+    },
+    {
+        "candidate_id": "CAND_020",
+        "name": "Ananya Kapoor",
+        "role": "Frontend Developer",
+        "experience_years": 8,
+        "skills": [
+            "Next.js",
+            "TypeScript",
+            "React",
+            "Jest",
+            "Git"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 12",
+        "projects": [
+            "Developed a prototype using Next.js.",
+            "Implemented application features using TypeScript.",
+            "Tested and documented solutions using React."
+        ],
+        "certifications": [
+            "Synthetic training credential in Next.js"
+        ],
+        "synthetic": true,
+        "filename": "CAND_020.txt"
+    },
+    {
+        "candidate_id": "CAND_021",
+        "name": "Ananya Sharma",
+        "role": "Backend Developer",
+        "experience_years": 3,
+        "skills": [
+            "Flask",
+            "Django",
+            "REST API",
+            "Docker",
+            "PostgreSQL",
+            "Git",
+            "AWS",
+            "Python",
+            "FastAPI"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 14",
+        "projects": [
+            "Developed a prototype using Flask.",
+            "Implemented application features using Django.",
+            "Tested and documented solutions using REST API."
+        ],
+        "certifications": [
+            "Synthetic training credential in Flask"
+        ],
+        "synthetic": true,
+        "filename": "CAND_021.pdf"
+    },
+    {
+        "candidate_id": "CAND_022",
+        "name": "Rohan Shah",
+        "role": "Backend Developer",
+        "experience_years": 0,
+        "skills": [
+            "REST API",
+            "Docker",
+            "Flask",
+            "FastAPI",
+            "Django"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 4",
+        "projects": [
+            "Developed a prototype using REST API.",
+            "Implemented application features using Docker.",
+            "Tested and documented solutions using Flask."
+        ],
+        "certifications": [
+            "Synthetic training credential in REST API"
+        ],
+        "synthetic": true,
+        "filename": "CAND_022.docx"
+    },
+    {
+        "candidate_id": "CAND_023",
+        "name": "Ananya Patel",
+        "role": "Backend Developer",
+        "experience_years": 6,
+        "skills": [
+            "Python",
+            "Redis",
+            "Flask",
+            "Django",
+            "AWS",
+            "FastAPI",
+            "PostgreSQL",
+            "Git",
+            "REST API",
+            "Docker"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 7",
+        "projects": [
+            "Developed a prototype using Python.",
+            "Implemented application features using Redis.",
+            "Tested and documented solutions using Flask."
+        ],
+        "certifications": [
+            "Synthetic training credential in Python"
+        ],
+        "synthetic": true,
+        "filename": "CAND_023.txt"
+    },
+    {
+        "candidate_id": "CAND_024",
+        "name": "Neha Verma",
+        "role": "Backend Developer",
+        "experience_years": 6,
+        "skills": [
+            "PostgreSQL",
+            "Django",
+            "Git",
+            "FastAPI",
+            "REST API",
+            "Redis"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 18",
+        "projects": [
+            "Developed a prototype using PostgreSQL.",
+            "Implemented application features using Django.",
+            "Tested and documented solutions using Git."
+        ],
+        "certifications": [
+            "Synthetic training credential in PostgreSQL"
+        ],
+        "synthetic": true,
+        "filename": "CAND_024.pdf"
+    },
+    {
+        "candidate_id": "CAND_025",
+        "name": "Rahul Sharma",
+        "role": "Backend Developer",
+        "experience_years": 5,
+        "skills": [
+            "Django",
+            "PostgreSQL",
+            "FastAPI",
+            "AWS"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 2",
+        "projects": [
+            "Developed a prototype using Django.",
+            "Implemented application features using PostgreSQL.",
+            "Tested and documented solutions using FastAPI."
+        ],
+        "certifications": [
+            "Synthetic training credential in Django"
+        ],
+        "synthetic": true,
+        "filename": "CAND_025.docx"
+    },
+    {
+        "candidate_id": "CAND_026",
+        "name": "Arjun Gupta",
+        "role": "Backend Developer",
+        "experience_years": 1,
+        "skills": [
+            "Docker",
+            "REST API",
+            "AWS",
+            "Flask",
+            "PostgreSQL",
+            "Redis",
+            "Python",
+            "Django"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 7",
+        "projects": [
+            "Developed a prototype using Docker.",
+            "Implemented application features using REST API.",
+            "Tested and documented solutions using AWS."
+        ],
+        "certifications": [
+            "Synthetic training credential in Docker"
+        ],
+        "synthetic": true,
+        "filename": "CAND_026.docx"
+    },
+    {
+        "candidate_id": "CAND_027",
+        "name": "Rahul Das",
+        "role": "Backend Developer",
+        "experience_years": 4,
+        "skills": [
+            "Docker",
+            "Python",
+            "Flask",
+            "FastAPI"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 3",
+        "projects": [
+            "Developed a prototype using Docker.",
+            "Implemented application features using Python.",
+            "Tested and documented solutions using Flask."
+        ],
+        "certifications": [
+            "Synthetic training credential in Docker"
+        ],
+        "synthetic": true,
+        "filename": "CAND_027.txt"
+    },
+    {
+        "candidate_id": "CAND_028",
+        "name": "Rohan Verma",
+        "role": "Backend Developer",
+        "experience_years": 10,
+        "skills": [
+            "Git",
+            "REST API",
+            "Django",
+            "AWS",
+            "FastAPI",
+            "PostgreSQL"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 14",
+        "projects": [
+            "Developed a prototype using Git.",
+            "Implemented application features using REST API.",
+            "Tested and documented solutions using Django."
+        ],
+        "certifications": [
+            "Synthetic training credential in Git"
+        ],
+        "synthetic": true,
+        "filename": "CAND_028.docx"
+    },
+    {
+        "candidate_id": "CAND_029",
+        "name": "Rahul Kapoor",
+        "role": "Backend Developer",
+        "experience_years": 5,
+        "skills": [
+            "PostgreSQL",
+            "AWS",
+            "FastAPI",
+            "Django",
+            "Flask",
+            "REST API",
+            "Docker"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 19",
+        "projects": [
+            "Developed a prototype using PostgreSQL.",
+            "Implemented application features using AWS.",
+            "Tested and documented solutions using FastAPI."
+        ],
+        "certifications": [
+            "Synthetic training credential in PostgreSQL"
+        ],
+        "synthetic": true,
+        "filename": "CAND_029.txt"
+    },
+    {
+        "candidate_id": "CAND_030",
+        "name": "Ananya Das",
+        "role": "Backend Developer",
+        "experience_years": 4,
+        "skills": [
+            "AWS",
+            "Python",
+            "PostgreSQL",
+            "FastAPI",
+            "Django",
+            "Flask",
+            "Docker"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 15",
+        "projects": [
+            "Developed a prototype using AWS.",
+            "Implemented application features using Python.",
+            "Tested and documented solutions using PostgreSQL."
+        ],
+        "certifications": [
+            "Synthetic training credential in AWS"
+        ],
+        "synthetic": true,
+        "filename": "CAND_030.txt"
+    },
+    {
+        "candidate_id": "CAND_031",
+        "name": "Aarav Singh",
+        "role": "Backend Developer",
+        "experience_years": 7,
+        "skills": [
+            "Flask",
+            "AWS",
+            "Redis",
+            "Docker",
+            "REST API",
+            "Django",
+            "Python",
+            "PostgreSQL",
+            "FastAPI"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using Flask.",
+            "Implemented application features using AWS.",
+            "Tested and documented solutions using Redis."
+        ],
+        "certifications": [
+            "Synthetic training credential in Flask"
+        ],
+        "synthetic": true,
+        "filename": "CAND_031.txt"
+    },
+    {
+        "candidate_id": "CAND_032",
+        "name": "Arjun Kapoor",
+        "role": "Backend Developer",
+        "experience_years": 10,
+        "skills": [
+            "Flask",
+            "Git",
+            "FastAPI",
+            "Python",
+            "Docker",
+            "Django"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 20",
+        "projects": [
+            "Developed a prototype using Flask.",
+            "Implemented application features using Git.",
+            "Tested and documented solutions using FastAPI."
+        ],
+        "certifications": [
+            "Synthetic training credential in Flask"
+        ],
+        "synthetic": true,
+        "filename": "CAND_032.pdf"
+    },
+    {
+        "candidate_id": "CAND_033",
+        "name": "Priya Gupta",
+        "role": "Backend Developer",
+        "experience_years": 12,
+        "skills": [
+            "Redis",
+            "Docker",
+            "Flask",
+            "REST API"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 13",
+        "projects": [
+            "Developed a prototype using Redis.",
+            "Implemented application features using Docker.",
+            "Tested and documented solutions using Flask."
+        ],
+        "certifications": [
+            "Synthetic training credential in Redis"
+        ],
+        "synthetic": true,
+        "filename": "CAND_033.pdf"
+    },
+    {
+        "candidate_id": "CAND_034",
+        "name": "Kabir Das",
+        "role": "Backend Developer",
+        "experience_years": 7,
+        "skills": [
+            "Flask",
+            "FastAPI",
+            "Python",
+            "Docker",
+            "Redis",
+            "Git",
+            "Django"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 17",
+        "projects": [
+            "Developed a prototype using Flask.",
+            "Implemented application features using FastAPI.",
+            "Tested and documented solutions using Python."
+        ],
+        "certifications": [
+            "Synthetic training credential in Flask"
+        ],
+        "synthetic": true,
+        "filename": "CAND_034.txt"
+    },
+    {
+        "candidate_id": "CAND_035",
+        "name": "Isha Rao",
+        "role": "Backend Developer",
+        "experience_years": 7,
+        "skills": [
+            "AWS",
+            "Flask",
+            "Django",
+            "Git"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 15",
+        "projects": [
+            "Developed a prototype using AWS.",
+            "Implemented application features using Flask.",
+            "Tested and documented solutions using Django."
+        ],
+        "certifications": [
+            "Synthetic training credential in AWS"
+        ],
+        "synthetic": true,
+        "filename": "CAND_035.txt"
+    },
+    {
+        "candidate_id": "CAND_036",
+        "name": "Arjun Rao",
+        "role": "Backend Developer",
+        "experience_years": 10,
+        "skills": [
+            "AWS",
+            "REST API",
+            "Redis",
+            "PostgreSQL",
+            "Git",
+            "Docker",
+            "Flask",
+            "FastAPI"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 6",
+        "projects": [
+            "Developed a prototype using AWS.",
+            "Implemented application features using REST API.",
+            "Tested and documented solutions using Redis."
+        ],
+        "certifications": [
+            "Synthetic training credential in AWS"
+        ],
+        "synthetic": true,
+        "filename": "CAND_036.txt"
+    },
+    {
+        "candidate_id": "CAND_037",
+        "name": "Neha Singh",
+        "role": "Backend Developer",
+        "experience_years": 11,
+        "skills": [
+            "Redis",
+            "Git",
+            "PostgreSQL",
+            "Docker",
+            "Django",
+            "FastAPI",
+            "Flask",
+            "AWS",
+            "Python",
+            "REST API"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 3",
+        "projects": [
+            "Developed a prototype using Redis.",
+            "Implemented application features using Git.",
+            "Tested and documented solutions using PostgreSQL."
+        ],
+        "certifications": [
+            "Synthetic training credential in Redis"
+        ],
+        "synthetic": true,
+        "filename": "CAND_037.txt"
+    },
+    {
+        "candidate_id": "CAND_038",
+        "name": "Priya Patel",
+        "role": "Backend Developer",
+        "experience_years": 11,
+        "skills": [
+            "Flask",
+            "PostgreSQL",
+            "REST API",
+            "FastAPI",
+            "AWS",
+            "Python"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 5",
+        "projects": [
+            "Developed a prototype using Flask.",
+            "Implemented application features using PostgreSQL.",
+            "Tested and documented solutions using REST API."
+        ],
+        "certifications": [
+            "Synthetic training credential in Flask"
+        ],
+        "synthetic": true,
+        "filename": "CAND_038.docx"
+    },
+    {
+        "candidate_id": "CAND_039",
+        "name": "Rahul Mehta",
+        "role": "Backend Developer",
+        "experience_years": 3,
+        "skills": [
+            "FastAPI",
+            "Flask",
+            "Django",
+            "AWS",
+            "Docker",
+            "Git",
+            "REST API"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 2",
+        "projects": [
+            "Developed a prototype using FastAPI.",
+            "Implemented application features using Flask.",
+            "Tested and documented solutions using Django."
+        ],
+        "certifications": [
+            "Synthetic training credential in FastAPI"
+        ],
+        "synthetic": true,
+        "filename": "CAND_039.docx"
+    },
+    {
+        "candidate_id": "CAND_040",
+        "name": "Mira Patel",
+        "role": "Backend Developer",
+        "experience_years": 3,
+        "skills": [
+            "Docker",
+            "Git",
+            "Python",
+            "AWS",
+            "PostgreSQL",
+            "Flask",
+            "REST API",
+            "Redis",
+            "Django",
+            "FastAPI"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 14",
+        "projects": [
+            "Developed a prototype using Docker.",
+            "Implemented application features using Git.",
+            "Tested and documented solutions using Python."
+        ],
+        "certifications": [
+            "Synthetic training credential in Docker"
+        ],
+        "synthetic": true,
+        "filename": "CAND_040.docx"
+    },
+    {
+        "candidate_id": "CAND_041",
+        "name": "Ananya Verma",
+        "role": "Full Stack Developer",
+        "experience_years": 8,
+        "skills": [
+            "REST API",
+            "Django",
+            "Docker",
+            "JavaScript",
+            "Python",
+            "TypeScript",
+            "Node.js",
+            "React",
+            "PostgreSQL"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 13",
+        "projects": [
+            "Developed a prototype using REST API.",
+            "Implemented application features using Django.",
+            "Tested and documented solutions using Docker."
+        ],
+        "certifications": [
+            "Synthetic training credential in REST API"
+        ],
+        "synthetic": true,
+        "filename": "CAND_041.docx"
+    },
+    {
+        "candidate_id": "CAND_042",
+        "name": "Rohan Das",
+        "role": "Full Stack Developer",
+        "experience_years": 11,
+        "skills": [
+            "Docker",
+            "Python",
+            "React",
+            "Django",
+            "Node.js"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 1",
+        "projects": [
+            "Developed a prototype using Docker.",
+            "Implemented application features using Python.",
+            "Tested and documented solutions using React."
+        ],
+        "certifications": [
+            "Synthetic training credential in Docker"
+        ],
+        "synthetic": true,
+        "filename": "CAND_042.docx"
+    },
+    {
+        "candidate_id": "CAND_043",
+        "name": "Ananya Gupta",
+        "role": "Full Stack Developer",
+        "experience_years": 1,
+        "skills": [
+            "PostgreSQL",
+            "Python",
+            "Docker",
+            "JavaScript",
+            "React",
+            "REST API",
+            "Django",
+            "TypeScript",
+            "MongoDB"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 11",
+        "projects": [
+            "Developed a prototype using PostgreSQL.",
+            "Implemented application features using Python.",
+            "Tested and documented solutions using Docker."
+        ],
+        "certifications": [
+            "Synthetic training credential in PostgreSQL"
+        ],
+        "synthetic": true,
+        "filename": "CAND_043.txt"
+    },
+    {
+        "candidate_id": "CAND_044",
+        "name": "Arjun Sharma",
+        "role": "Full Stack Developer",
+        "experience_years": 5,
+        "skills": [
+            "PostgreSQL",
+            "Node.js",
+            "TypeScript",
+            "Python",
+            "React",
+            "Django",
+            "MongoDB",
+            "Docker",
+            "REST API",
+            "JavaScript"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 3",
+        "projects": [
+            "Developed a prototype using PostgreSQL.",
+            "Implemented application features using Node.js.",
+            "Tested and documented solutions using TypeScript."
+        ],
+        "certifications": [
+            "Synthetic training credential in PostgreSQL"
+        ],
+        "synthetic": true,
+        "filename": "CAND_044.pdf"
+    },
+    {
+        "candidate_id": "CAND_045",
+        "name": "Mira Singh",
+        "role": "Full Stack Developer",
+        "experience_years": 12,
+        "skills": [
+            "React",
+            "TypeScript",
+            "Django",
+            "JavaScript",
+            "REST API",
+            "Node.js",
+            "PostgreSQL",
+            "MongoDB",
+            "Python"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 4",
+        "projects": [
+            "Developed a prototype using React.",
+            "Implemented application features using TypeScript.",
+            "Tested and documented solutions using Django."
+        ],
+        "certifications": [
+            "Synthetic training credential in React"
+        ],
+        "synthetic": true,
+        "filename": "CAND_045.txt"
+    },
+    {
+        "candidate_id": "CAND_046",
+        "name": "Kabir Verma",
+        "role": "Full Stack Developer",
+        "experience_years": 9,
+        "skills": [
+            "Docker",
+            "Node.js",
+            "MongoDB",
+            "JavaScript",
+            "REST API"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 4",
+        "projects": [
+            "Developed a prototype using Docker.",
+            "Implemented application features using Node.js.",
+            "Tested and documented solutions using MongoDB."
+        ],
+        "certifications": [
+            "Synthetic training credential in Docker"
+        ],
+        "synthetic": true,
+        "filename": "CAND_046.txt"
+    },
+    {
+        "candidate_id": "CAND_047",
+        "name": "Kabir Shah",
+        "role": "Full Stack Developer",
+        "experience_years": 12,
+        "skills": [
+            "Python",
+            "Node.js",
+            "JavaScript",
+            "REST API",
+            "React",
+            "TypeScript",
+            "Django",
+            "Docker",
+            "MongoDB",
+            "PostgreSQL"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using Python.",
+            "Implemented application features using Node.js.",
+            "Tested and documented solutions using JavaScript."
+        ],
+        "certifications": [
+            "Synthetic training credential in Python"
+        ],
+        "synthetic": true,
+        "filename": "CAND_047.docx"
+    },
+    {
+        "candidate_id": "CAND_048",
+        "name": "Kabir Sharma",
+        "role": "Full Stack Developer",
+        "experience_years": 1,
+        "skills": [
+            "Node.js",
+            "JavaScript",
+            "React",
+            "Python",
+            "TypeScript",
+            "Django",
+            "PostgreSQL",
+            "Docker",
+            "REST API"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 14",
+        "projects": [
+            "Developed a prototype using Node.js.",
+            "Implemented application features using JavaScript.",
+            "Tested and documented solutions using React."
+        ],
+        "certifications": [
+            "Synthetic training credential in Node.js"
+        ],
+        "synthetic": true,
+        "filename": "CAND_048.docx"
+    },
+    {
+        "candidate_id": "CAND_049",
+        "name": "Aarav Kapoor",
+        "role": "Full Stack Developer",
+        "experience_years": 7,
+        "skills": [
+            "PostgreSQL",
+            "MongoDB",
+            "Docker",
+            "REST API"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 14",
+        "projects": [
+            "Developed a prototype using PostgreSQL.",
+            "Implemented application features using MongoDB.",
+            "Tested and documented solutions using Docker."
+        ],
+        "certifications": [
+            "Synthetic training credential in PostgreSQL"
+        ],
+        "synthetic": true,
+        "filename": "CAND_049.pdf"
+    },
+    {
+        "candidate_id": "CAND_050",
+        "name": "Ananya Rao",
+        "role": "Full Stack Developer",
+        "experience_years": 2,
+        "skills": [
+            "REST API",
+            "Node.js",
+            "Docker",
+            "Django",
+            "PostgreSQL",
+            "TypeScript",
+            "Python",
+            "JavaScript",
+            "React"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 9",
+        "projects": [
+            "Developed a prototype using REST API.",
+            "Implemented application features using Node.js.",
+            "Tested and documented solutions using Docker."
+        ],
+        "certifications": [
+            "Synthetic training credential in REST API"
+        ],
+        "synthetic": true,
+        "filename": "CAND_050.txt"
+    },
+    {
+        "candidate_id": "CAND_051",
+        "name": "Neha Gupta",
+        "role": "Full Stack Developer",
+        "experience_years": 7,
+        "skills": [
+            "Docker",
+            "PostgreSQL",
+            "MongoDB",
+            "React",
+            "Django"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 6",
+        "projects": [
+            "Developed a prototype using Docker.",
+            "Implemented application features using PostgreSQL.",
+            "Tested and documented solutions using MongoDB."
+        ],
+        "certifications": [
+            "Synthetic training credential in Docker"
+        ],
+        "synthetic": true,
+        "filename": "CAND_051.pdf"
+    },
+    {
+        "candidate_id": "CAND_052",
+        "name": "Arjun Verma",
+        "role": "Full Stack Developer",
+        "experience_years": 7,
+        "skills": [
+            "MongoDB",
+            "Node.js",
+            "TypeScript",
+            "Python",
+            "REST API"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 9",
+        "projects": [
+            "Developed a prototype using MongoDB.",
+            "Implemented application features using Node.js.",
+            "Tested and documented solutions using TypeScript."
+        ],
+        "certifications": [
+            "Synthetic training credential in MongoDB"
+        ],
+        "synthetic": true,
+        "filename": "CAND_052.pdf"
+    },
+    {
+        "candidate_id": "CAND_053",
+        "name": "Aarav Patel",
+        "role": "Full Stack Developer",
+        "experience_years": 8,
+        "skills": [
+            "REST API",
+            "Django",
+            "JavaScript",
+            "Docker"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 14",
+        "projects": [
+            "Developed a prototype using REST API.",
+            "Implemented application features using Django.",
+            "Tested and documented solutions using JavaScript."
+        ],
+        "certifications": [
+            "Synthetic training credential in REST API"
+        ],
+        "synthetic": true,
+        "filename": "CAND_053.docx"
+    },
+    {
+        "candidate_id": "CAND_054",
+        "name": "Priya Shah",
+        "role": "Full Stack Developer",
+        "experience_years": 7,
+        "skills": [
+            "Django",
+            "Docker",
+            "REST API",
+            "TypeScript",
+            "React",
+            "MongoDB",
+            "Python",
+            "Node.js"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using Django.",
+            "Implemented application features using Docker.",
+            "Tested and documented solutions using REST API."
+        ],
+        "certifications": [
+            "Synthetic training credential in Django"
+        ],
+        "synthetic": true,
+        "filename": "CAND_054.docx"
+    },
+    {
+        "candidate_id": "CAND_055",
+        "name": "Mira Verma",
+        "role": "Full Stack Developer",
+        "experience_years": 4,
+        "skills": [
+            "TypeScript",
+            "MongoDB",
+            "Docker",
+            "Node.js",
+            "PostgreSQL",
+            "Python",
+            "Django",
+            "REST API",
+            "JavaScript"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 15",
+        "projects": [
+            "Developed a prototype using TypeScript.",
+            "Implemented application features using MongoDB.",
+            "Tested and documented solutions using Docker."
+        ],
+        "certifications": [
+            "Synthetic training credential in TypeScript"
+        ],
+        "synthetic": true,
+        "filename": "CAND_055.txt"
+    },
+    {
+        "candidate_id": "CAND_056",
+        "name": "Ananya Singh",
+        "role": "AI/ML Engineer",
+        "experience_years": 4,
+        "skills": [
+            "LangChain",
+            "TensorFlow",
+            "Machine Learning",
+            "LangGraph",
+            "LLM",
+            "PyTorch"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 18",
+        "projects": [
+            "Developed a prototype using LangChain.",
+            "Implemented application features using TensorFlow.",
+            "Tested and documented solutions using Machine Learning."
+        ],
+        "certifications": [
+            "Synthetic training credential in LangChain"
+        ],
+        "synthetic": true,
+        "filename": "CAND_056.docx"
+    },
+    {
+        "candidate_id": "CAND_057",
+        "name": "Priya Singh",
+        "role": "AI/ML Engineer",
+        "experience_years": 12,
+        "skills": [
+            "PyTorch",
+            "TensorFlow",
+            "FAISS",
+            "LangGraph",
+            "LLM",
+            "FastAPI",
+            "LangChain",
+            "Python",
+            "RAG"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using PyTorch.",
+            "Implemented application features using TensorFlow.",
+            "Tested and documented solutions using FAISS."
+        ],
+        "certifications": [
+            "Synthetic training credential in PyTorch"
+        ],
+        "synthetic": true,
+        "filename": "CAND_057.txt"
+    },
+    {
+        "candidate_id": "CAND_058",
+        "name": "Kabir Singh",
+        "role": "AI/ML Engineer",
+        "experience_years": 5,
+        "skills": [
+            "LangChain",
+            "Python",
+            "PyTorch",
+            "LLM",
+            "FAISS"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 18",
+        "projects": [
+            "Developed a prototype using LangChain.",
+            "Implemented application features using Python.",
+            "Tested and documented solutions using PyTorch."
+        ],
+        "certifications": [
+            "Synthetic training credential in LangChain"
+        ],
+        "synthetic": true,
+        "filename": "CAND_058.docx"
+    },
+    {
+        "candidate_id": "CAND_059",
+        "name": "Rohan Patel",
+        "role": "AI/ML Engineer",
+        "experience_years": 4,
+        "skills": [
+            "PyTorch",
+            "LLM",
+            "Machine Learning",
+            "RAG",
+            "Python",
+            "LangChain",
+            "FastAPI",
+            "FAISS",
+            "TensorFlow"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 11",
+        "projects": [
+            "Developed a prototype using PyTorch.",
+            "Implemented application features using LLM.",
+            "Tested and documented solutions using Machine Learning."
+        ],
+        "certifications": [
+            "Synthetic training credential in PyTorch"
+        ],
+        "synthetic": true,
+        "filename": "CAND_059.pdf"
+    },
+    {
+        "candidate_id": "CAND_060",
+        "name": "Kabir Patel",
+        "role": "AI/ML Engineer",
+        "experience_years": 2,
+        "skills": [
+            "LangChain",
+            "LLM",
+            "Machine Learning",
+            "RAG"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 13",
+        "projects": [
+            "Developed a prototype using LangChain.",
+            "Implemented application features using LLM.",
+            "Tested and documented solutions using Machine Learning."
+        ],
+        "certifications": [
+            "Synthetic training credential in LangChain"
+        ],
+        "synthetic": true,
+        "filename": "CAND_060.txt"
+    },
+    {
+        "candidate_id": "CAND_061",
+        "name": "Rohan Rao",
+        "role": "AI/ML Engineer",
+        "experience_years": 7,
+        "skills": [
+            "FastAPI",
+            "Python",
+            "PyTorch",
+            "Machine Learning"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 10",
+        "projects": [
+            "Developed a prototype using FastAPI.",
+            "Implemented application features using Python.",
+            "Tested and documented solutions using PyTorch."
+        ],
+        "certifications": [
+            "Synthetic training credential in FastAPI"
+        ],
+        "synthetic": true,
+        "filename": "CAND_061.pdf"
+    },
+    {
+        "candidate_id": "CAND_062",
+        "name": "Aarav Mehta",
+        "role": "AI/ML Engineer",
+        "experience_years": 1,
+        "skills": [
+            "Machine Learning",
+            "FAISS",
+            "RAG",
+            "LangChain",
+            "LLM"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using Machine Learning.",
+            "Implemented application features using FAISS.",
+            "Tested and documented solutions using RAG."
+        ],
+        "certifications": [
+            "Synthetic training credential in Machine Learning"
+        ],
+        "synthetic": true,
+        "filename": "CAND_062.txt"
+    },
+    {
+        "candidate_id": "CAND_063",
+        "name": "Aarav Verma",
+        "role": "AI/ML Engineer",
+        "experience_years": 12,
+        "skills": [
+            "RAG",
+            "LLM",
+            "FAISS",
+            "PyTorch",
+            "LangChain",
+            "TensorFlow",
+            "FastAPI",
+            "LangGraph"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 2",
+        "projects": [
+            "Developed a prototype using RAG.",
+            "Implemented application features using LLM.",
+            "Tested and documented solutions using FAISS."
+        ],
+        "certifications": [
+            "Synthetic training credential in RAG"
+        ],
+        "synthetic": true,
+        "filename": "CAND_063.pdf"
+    },
+    {
+        "candidate_id": "CAND_064",
+        "name": "Kabir Kapoor",
+        "role": "AI/ML Engineer",
+        "experience_years": 9,
+        "skills": [
+            "Machine Learning",
+            "TensorFlow",
+            "FAISS",
+            "PyTorch",
+            "LangGraph",
+            "Python",
+            "FastAPI",
+            "LangChain",
+            "RAG"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 3",
+        "projects": [
+            "Developed a prototype using Machine Learning.",
+            "Implemented application features using TensorFlow.",
+            "Tested and documented solutions using FAISS."
+        ],
+        "certifications": [
+            "Synthetic training credential in Machine Learning"
+        ],
+        "synthetic": true,
+        "filename": "CAND_064.txt"
+    },
+    {
+        "candidate_id": "CAND_065",
+        "name": "Rahul Patel",
+        "role": "AI/ML Engineer",
+        "experience_years": 2,
+        "skills": [
+            "RAG",
+            "LLM",
+            "FAISS",
+            "PyTorch"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using RAG.",
+            "Implemented application features using LLM.",
+            "Tested and documented solutions using FAISS."
+        ],
+        "certifications": [
+            "Synthetic training credential in RAG"
+        ],
+        "synthetic": true,
+        "filename": "CAND_065.pdf"
+    },
+    {
+        "candidate_id": "CAND_066",
+        "name": "Mira Gupta",
+        "role": "AI/ML Engineer",
+        "experience_years": 4,
+        "skills": [
+            "LangChain",
+            "LLM",
+            "Machine Learning",
+            "LangGraph",
+            "FAISS",
+            "PyTorch",
+            "RAG",
+            "TensorFlow",
+            "Python"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using LangChain.",
+            "Implemented application features using LLM.",
+            "Tested and documented solutions using Machine Learning."
+        ],
+        "certifications": [
+            "Synthetic training credential in LangChain"
+        ],
+        "synthetic": true,
+        "filename": "CAND_066.pdf"
+    },
+    {
+        "candidate_id": "CAND_067",
+        "name": "Isha Gupta",
+        "role": "AI/ML Engineer",
+        "experience_years": 10,
+        "skills": [
+            "LangChain",
+            "PyTorch",
+            "Machine Learning",
+            "Python",
+            "LLM"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 20",
+        "projects": [
+            "Developed a prototype using LangChain.",
+            "Implemented application features using PyTorch.",
+            "Tested and documented solutions using Machine Learning."
+        ],
+        "certifications": [
+            "Synthetic training credential in LangChain"
+        ],
+        "synthetic": true,
+        "filename": "CAND_067.pdf"
+    },
+    {
+        "candidate_id": "CAND_068",
+        "name": "Arjun Das",
+        "role": "AI/ML Engineer",
+        "experience_years": 11,
+        "skills": [
+            "FastAPI",
+            "LangChain",
+            "LLM",
+            "Python",
+            "TensorFlow",
+            "PyTorch",
+            "LangGraph",
+            "Machine Learning",
+            "FAISS",
+            "RAG"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 20",
+        "projects": [
+            "Developed a prototype using FastAPI.",
+            "Implemented application features using LangChain.",
+            "Tested and documented solutions using LLM."
+        ],
+        "certifications": [
+            "Synthetic training credential in FastAPI"
+        ],
+        "synthetic": true,
+        "filename": "CAND_068.txt"
+    },
+    {
+        "candidate_id": "CAND_069",
+        "name": "Neha Sharma",
+        "role": "AI/ML Engineer",
+        "experience_years": 0,
+        "skills": [
+            "LangGraph",
+            "LangChain",
+            "Python",
+            "LLM",
+            "Machine Learning",
+            "FAISS",
+            "RAG"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 9",
+        "projects": [
+            "Developed a prototype using LangGraph.",
+            "Implemented application features using LangChain.",
+            "Tested and documented solutions using Python."
+        ],
+        "certifications": [
+            "Synthetic training credential in LangGraph"
+        ],
+        "synthetic": true,
+        "filename": "CAND_069.docx"
+    },
+    {
+        "candidate_id": "CAND_070",
+        "name": "Rohan Sharma",
+        "role": "AI/ML Engineer",
+        "experience_years": 9,
+        "skills": [
+            "PyTorch",
+            "LLM",
+            "FAISS",
+            "FastAPI"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 19",
+        "projects": [
+            "Developed a prototype using PyTorch.",
+            "Implemented application features using LLM.",
+            "Tested and documented solutions using FAISS."
+        ],
+        "certifications": [
+            "Synthetic training credential in PyTorch"
+        ],
+        "synthetic": true,
+        "filename": "CAND_070.txt"
+    },
+    {
+        "candidate_id": "CAND_071",
+        "name": "Aarav Sharma",
+        "role": "Data Scientist",
+        "experience_years": 6,
+        "skills": [
+            "Power BI",
+            "SQL",
+            "Tableau",
+            "Pandas",
+            "NumPy",
+            "XGBoost",
+            "Scikit-learn",
+            "Statistics",
+            "Python"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 11",
+        "projects": [
+            "Developed a prototype using Power BI.",
+            "Implemented application features using SQL.",
+            "Tested and documented solutions using Tableau."
+        ],
+        "certifications": [
+            "Synthetic training credential in Power BI"
+        ],
+        "synthetic": true,
+        "filename": "CAND_071.txt"
+    },
+    {
+        "candidate_id": "CAND_072",
+        "name": "Neha Mehta",
+        "role": "Data Scientist",
+        "experience_years": 6,
+        "skills": [
+            "Power BI",
+            "Scikit-learn",
+            "XGBoost",
+            "Tableau",
+            "Machine Learning",
+            "Python",
+            "NumPy",
+            "Statistics",
+            "SQL"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 11",
+        "projects": [
+            "Developed a prototype using Power BI.",
+            "Implemented application features using Scikit-learn.",
+            "Tested and documented solutions using XGBoost."
+        ],
+        "certifications": [
+            "Synthetic training credential in Power BI"
+        ],
+        "synthetic": true,
+        "filename": "CAND_072.txt"
+    },
+    {
+        "candidate_id": "CAND_073",
+        "name": "Priya Kapoor",
+        "role": "Data Scientist",
+        "experience_years": 1,
+        "skills": [
+            "XGBoost",
+            "Machine Learning",
+            "Python",
+            "Statistics",
+            "Scikit-learn",
+            "NumPy",
+            "Tableau",
+            "Power BI",
+            "Pandas",
+            "SQL"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 16",
+        "projects": [
+            "Developed a prototype using XGBoost.",
+            "Implemented application features using Machine Learning.",
+            "Tested and documented solutions using Python."
+        ],
+        "certifications": [
+            "Synthetic training credential in XGBoost"
+        ],
+        "synthetic": true,
+        "filename": "CAND_073.txt"
+    },
+    {
+        "candidate_id": "CAND_074",
+        "name": "Neha Das",
+        "role": "Data Scientist",
+        "experience_years": 10,
+        "skills": [
+            "Python",
+            "NumPy",
+            "Scikit-learn",
+            "Power BI",
+            "SQL",
+            "Pandas",
+            "Machine Learning"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 16",
+        "projects": [
+            "Developed a prototype using Python.",
+            "Implemented application features using NumPy.",
+            "Tested and documented solutions using Scikit-learn."
+        ],
+        "certifications": [
+            "Synthetic training credential in Python"
+        ],
+        "synthetic": true,
+        "filename": "CAND_074.txt"
+    },
+    {
+        "candidate_id": "CAND_075",
+        "name": "Priya Das",
+        "role": "Data Scientist",
+        "experience_years": 1,
+        "skills": [
+            "Tableau",
+            "NumPy",
+            "Pandas",
+            "Power BI"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 1",
+        "projects": [
+            "Developed a prototype using Tableau.",
+            "Implemented application features using NumPy.",
+            "Tested and documented solutions using Pandas."
+        ],
+        "certifications": [
+            "Synthetic training credential in Tableau"
+        ],
+        "synthetic": true,
+        "filename": "CAND_075.docx"
+    },
+    {
+        "candidate_id": "CAND_076",
+        "name": "Rahul Gupta",
+        "role": "Data Scientist",
+        "experience_years": 8,
+        "skills": [
+            "SQL",
+            "NumPy",
+            "Tableau",
+            "Machine Learning",
+            "Python",
+            "Power BI",
+            "XGBoost"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 10",
+        "projects": [
+            "Developed a prototype using SQL.",
+            "Implemented application features using NumPy.",
+            "Tested and documented solutions using Tableau."
+        ],
+        "certifications": [
+            "Synthetic training credential in SQL"
+        ],
+        "synthetic": true,
+        "filename": "CAND_076.pdf"
+    },
+    {
+        "candidate_id": "CAND_077",
+        "name": "Rohan Mehta",
+        "role": "Data Scientist",
+        "experience_years": 8,
+        "skills": [
+            "Scikit-learn",
+            "XGBoost",
+            "Power BI",
+            "NumPy",
+            "SQL",
+            "Machine Learning",
+            "Statistics",
+            "Tableau",
+            "Python"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 17",
+        "projects": [
+            "Developed a prototype using Scikit-learn.",
+            "Implemented application features using XGBoost.",
+            "Tested and documented solutions using Power BI."
+        ],
+        "certifications": [
+            "Synthetic training credential in Scikit-learn"
+        ],
+        "synthetic": true,
+        "filename": "CAND_077.docx"
+    },
+    {
+        "candidate_id": "CAND_078",
+        "name": "Isha Shah",
+        "role": "Data Scientist",
+        "experience_years": 11,
+        "skills": [
+            "SQL",
+            "Scikit-learn",
+            "XGBoost",
+            "Pandas",
+            "Machine Learning"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 1",
+        "projects": [
+            "Developed a prototype using SQL.",
+            "Implemented application features using Scikit-learn.",
+            "Tested and documented solutions using XGBoost."
+        ],
+        "certifications": [
+            "Synthetic training credential in SQL"
+        ],
+        "synthetic": true,
+        "filename": "CAND_078.txt"
+    },
+    {
+        "candidate_id": "CAND_079",
+        "name": "Rahul Rao",
+        "role": "Data Scientist",
+        "experience_years": 4,
+        "skills": [
+            "Scikit-learn",
+            "Power BI",
+            "Pandas",
+            "NumPy",
+            "Tableau",
+            "XGBoost",
+            "Machine Learning",
+            "SQL",
+            "Statistics"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 11",
+        "projects": [
+            "Developed a prototype using Scikit-learn.",
+            "Implemented application features using Power BI.",
+            "Tested and documented solutions using Pandas."
+        ],
+        "certifications": [
+            "Synthetic training credential in Scikit-learn"
+        ],
+        "synthetic": true,
+        "filename": "CAND_079.pdf"
+    },
+    {
+        "candidate_id": "CAND_080",
+        "name": "Isha Kapoor",
+        "role": "Data Scientist",
+        "experience_years": 3,
+        "skills": [
+            "NumPy",
+            "XGBoost",
+            "Tableau",
+            "Machine Learning",
+            "Power BI",
+            "Python",
+            "Pandas",
+            "Statistics",
+            "SQL"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 13",
+        "projects": [
+            "Developed a prototype using NumPy.",
+            "Implemented application features using XGBoost.",
+            "Tested and documented solutions using Tableau."
+        ],
+        "certifications": [
+            "Synthetic training credential in NumPy"
+        ],
+        "synthetic": true,
+        "filename": "CAND_080.pdf"
+    },
+    {
+        "candidate_id": "CAND_081",
+        "name": "Kabir Rao",
+        "role": "Data Engineer",
+        "experience_years": 6,
+        "skills": [
+            "Apache Spark",
+            "AWS",
+            "Python",
+            "SQL",
+            "Airflow",
+            "Kafka",
+            "Snowflake",
+            "ETL",
+            "Azure"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 17",
+        "projects": [
+            "Developed a prototype using Apache Spark.",
+            "Implemented application features using AWS.",
+            "Tested and documented solutions using Python."
+        ],
+        "certifications": [
+            "Synthetic training credential in Apache Spark"
+        ],
+        "synthetic": true,
+        "filename": "CAND_081.docx"
+    },
+    {
+        "candidate_id": "CAND_082",
+        "name": "Rohan Gupta",
+        "role": "Data Engineer",
+        "experience_years": 7,
+        "skills": [
+            "Apache Spark",
+            "Azure",
+            "Snowflake",
+            "Python"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 9",
+        "projects": [
+            "Developed a prototype using Apache Spark.",
+            "Implemented application features using Azure.",
+            "Tested and documented solutions using Snowflake."
+        ],
+        "certifications": [
+            "Synthetic training credential in Apache Spark"
+        ],
+        "synthetic": true,
+        "filename": "CAND_082.pdf"
+    },
+    {
+        "candidate_id": "CAND_083",
+        "name": "Rohan Kapoor",
+        "role": "Data Engineer",
+        "experience_years": 5,
+        "skills": [
+            "Azure",
+            "SQL",
+            "Kafka",
+            "Snowflake",
+            "AWS",
+            "Airflow",
+            "Databricks",
+            "ETL"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 16",
+        "projects": [
+            "Developed a prototype using Azure.",
+            "Implemented application features using SQL.",
+            "Tested and documented solutions using Kafka."
+        ],
+        "certifications": [
+            "Synthetic training credential in Azure"
+        ],
+        "synthetic": true,
+        "filename": "CAND_083.docx"
+    },
+    {
+        "candidate_id": "CAND_084",
+        "name": "Rahul Singh",
+        "role": "Data Engineer",
+        "experience_years": 8,
+        "skills": [
+            "Snowflake",
+            "SQL",
+            "Databricks",
+            "Kafka"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 10",
+        "projects": [
+            "Developed a prototype using Snowflake.",
+            "Implemented application features using SQL.",
+            "Tested and documented solutions using Databricks."
+        ],
+        "certifications": [
+            "Synthetic training credential in Snowflake"
+        ],
+        "synthetic": true,
+        "filename": "CAND_084.docx"
+    },
+    {
+        "candidate_id": "CAND_085",
+        "name": "Neha Kapoor",
+        "role": "Data Engineer",
+        "experience_years": 3,
+        "skills": [
+            "SQL",
+            "Azure",
+            "Snowflake",
+            "ETL",
+            "Kafka",
+            "Python",
+            "Databricks",
+            "Airflow",
+            "AWS"
+        ],
+        "education": "B.Tech Computer Science",
+        "company": "Fictional Tech Company 2",
+        "projects": [
+            "Developed a prototype using SQL.",
+            "Implemented application features using Azure.",
+            "Tested and documented solutions using Snowflake."
+        ],
+        "certifications": [
+            "Synthetic training credential in SQL"
+        ],
+        "synthetic": true,
+        "filename": "CAND_085.pdf"
+    },
+    {
+        "candidate_id": "CAND_086",
+        "name": "Aarav Rao",
+        "role": "Data Engineer",
+        "experience_years": 5,
+        "skills": [
+            "Python",
+            "Airflow",
+            "Kafka",
+            "Apache Spark",
+            "Databricks",
+            "SQL",
+            "ETL",
+            "Azure",
+            "AWS",
+            "Snowflake"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 6",
+        "projects": [
+            "Developed a prototype using Python.",
+            "Implemented application features using Airflow.",
+            "Tested and documented solutions using Kafka."
+        ],
+        "certifications": [
+            "Synthetic training credential in Python"
+        ],
+        "synthetic": true,
+        "filename": "CAND_086.docx"
+    },
+    {
+        "candidate_id": "CAND_087",
+        "name": "Priya Rao",
+        "role": "Data Engineer",
+        "experience_years": 1,
+        "skills": [
+            "Azure",
+            "Databricks",
+            "AWS",
+            "Airflow",
+            "SQL",
+            "Kafka",
+            "ETL",
+            "Apache Spark"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 15",
+        "projects": [
+            "Developed a prototype using Azure.",
+            "Implemented application features using Databricks.",
+            "Tested and documented solutions using AWS."
+        ],
+        "certifications": [
+            "Synthetic training credential in Azure"
+        ],
+        "synthetic": true,
+        "filename": "CAND_087.txt"
+    },
+    {
+        "candidate_id": "CAND_088",
+        "name": "Isha Mehta",
+        "role": "Data Engineer",
+        "experience_years": 4,
+        "skills": [
+            "Python",
+            "AWS",
+            "Airflow",
+            "Kafka",
+            "ETL",
+            "SQL",
+            "Snowflake",
+            "Azure",
+            "Apache Spark"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 10",
+        "projects": [
+            "Developed a prototype using Python.",
+            "Implemented application features using AWS.",
+            "Tested and documented solutions using Airflow."
+        ],
+        "certifications": [
+            "Synthetic training credential in Python"
+        ],
+        "synthetic": true,
+        "filename": "CAND_088.txt"
+    },
+    {
+        "candidate_id": "CAND_089",
+        "name": "Mira Shah",
+        "role": "Data Engineer",
+        "experience_years": 10,
+        "skills": [
+            "Airflow",
+            "AWS",
+            "Snowflake",
+            "SQL",
+            "Databricks",
+            "Kafka",
+            "Python"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 13",
+        "projects": [
+            "Developed a prototype using Airflow.",
+            "Implemented application features using AWS.",
+            "Tested and documented solutions using Snowflake."
+        ],
+        "certifications": [
+            "Synthetic training credential in Airflow"
+        ],
+        "synthetic": true,
+        "filename": "CAND_089.txt"
+    },
+    {
+        "candidate_id": "CAND_090",
+        "name": "Kabir Gupta",
+        "role": "Data Engineer",
+        "experience_years": 9,
+        "skills": [
+            "Snowflake",
+            "Airflow",
+            "ETL",
+            "Python",
+            "Kafka",
+            "Databricks"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 1",
+        "projects": [
+            "Developed a prototype using Snowflake.",
+            "Implemented application features using Airflow.",
+            "Tested and documented solutions using ETL."
+        ],
+        "certifications": [
+            "Synthetic training credential in Snowflake"
+        ],
+        "synthetic": true,
+        "filename": "CAND_090.txt"
+    },
+    {
+        "candidate_id": "CAND_091",
+        "name": "Rahul Verma",
+        "role": "DevOps Engineer",
+        "experience_years": 9,
+        "skills": [
+            "Docker",
+            "Git",
+            "Terraform",
+            "Linux",
+            "Kubernetes",
+            "CI/CD",
+            "AWS",
+            "Python",
+            "Azure",
+            "Jenkins"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 5",
+        "projects": [
+            "Developed a prototype using Docker.",
+            "Implemented application features using Git.",
+            "Tested and documented solutions using Terraform."
+        ],
+        "certifications": [
+            "Synthetic training credential in Docker"
+        ],
+        "synthetic": true,
+        "filename": "CAND_091.pdf"
+    },
+    {
+        "candidate_id": "CAND_092",
+        "name": "Mira Das",
+        "role": "DevOps Engineer",
+        "experience_years": 10,
+        "skills": [
+            "Docker",
+            "Terraform",
+            "Git",
+            "Python"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 12",
+        "projects": [
+            "Developed a prototype using Docker.",
+            "Implemented application features using Terraform.",
+            "Tested and documented solutions using Git."
+        ],
+        "certifications": [
+            "Synthetic training credential in Docker"
+        ],
+        "synthetic": true,
+        "filename": "CAND_092.docx"
+    },
+    {
+        "candidate_id": "CAND_093",
+        "name": "Mira Kapoor",
+        "role": "DevOps Engineer",
+        "experience_years": 11,
+        "skills": [
+            "Kubernetes",
+            "Terraform",
+            "Jenkins",
+            "Git",
+            "Azure"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 7",
+        "projects": [
+            "Developed a prototype using Kubernetes.",
+            "Implemented application features using Terraform.",
+            "Tested and documented solutions using Jenkins."
+        ],
+        "certifications": [
+            "Synthetic training credential in Kubernetes"
+        ],
+        "synthetic": true,
+        "filename": "CAND_093.pdf"
+    },
+    {
+        "candidate_id": "CAND_094",
+        "name": "Rohan Singh",
+        "role": "DevOps Engineer",
+        "experience_years": 2,
+        "skills": [
+            "CI/CD",
+            "Jenkins",
+            "Terraform",
+            "Linux",
+            "Kubernetes",
+            "AWS",
+            "Azure",
+            "Python",
+            "Git",
+            "Docker"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 3",
+        "projects": [
+            "Developed a prototype using CI/CD.",
+            "Implemented application features using Jenkins.",
+            "Tested and documented solutions using Terraform."
+        ],
+        "certifications": [
+            "Synthetic training credential in CI/CD"
+        ],
+        "synthetic": true,
+        "filename": "CAND_094.pdf"
+    },
+    {
+        "candidate_id": "CAND_095",
+        "name": "Ananya Shah",
+        "role": "DevOps Engineer",
+        "experience_years": 2,
+        "skills": [
+            "Azure",
+            "Linux",
+            "Jenkins",
+            "Docker",
+            "Python",
+            "CI/CD",
+            "AWS",
+            "Git",
+            "Terraform",
+            "Kubernetes"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 9",
+        "projects": [
+            "Developed a prototype using Azure.",
+            "Implemented application features using Linux.",
+            "Tested and documented solutions using Jenkins."
+        ],
+        "certifications": [
+            "Synthetic training credential in Azure"
+        ],
+        "synthetic": true,
+        "filename": "CAND_095.docx"
+    },
+    {
+        "candidate_id": "CAND_096",
+        "name": "Ananya Mehta",
+        "role": "DevOps Engineer",
+        "experience_years": 9,
+        "skills": [
+            "Jenkins",
+            "Kubernetes",
+            "Azure",
+            "Git",
+            "Docker",
+            "Terraform",
+            "AWS"
+        ],
+        "education": "B.Sc Computer Science",
+        "company": "Fictional Tech Company 8",
+        "projects": [
+            "Developed a prototype using Jenkins.",
+            "Implemented application features using Kubernetes.",
+            "Tested and documented solutions using Azure."
+        ],
+        "certifications": [
+            "Synthetic training credential in Jenkins"
+        ],
+        "synthetic": true,
+        "filename": "CAND_096.docx"
+    },
+    {
+        "candidate_id": "CAND_097",
+        "name": "Neha Rao",
+        "role": "DevOps Engineer",
+        "experience_years": 10,
+        "skills": [
+            "Git",
+            "Terraform",
+            "Linux",
+            "Docker"
+        ],
+        "education": "B.Tech Information Technology",
+        "company": "Fictional Tech Company 2",
+        "projects": [
+            "Developed a prototype using Git.",
+            "Implemented application features using Terraform.",
+            "Tested and documented solutions using Linux."
+        ],
+        "certifications": [
+            "Synthetic training credential in Git"
+        ],
+        "synthetic": true,
+        "filename": "CAND_097.pdf"
+    },
+    {
+        "candidate_id": "CAND_098",
+        "name": "Aarav Das",
+        "role": "DevOps Engineer",
+        "experience_years": 0,
+        "skills": [
+            "Git",
+            "Kubernetes",
+            "CI/CD",
+            "Python",
+            "Terraform",
+            "Linux"
+        ],
+        "education": "Master of Computer Applications",
+        "company": "Fictional Tech Company 15",
+        "projects": [
+            "Developed a prototype using Git.",
+            "Implemented application features using Kubernetes.",
+            "Tested and documented solutions using CI/CD."
+        ],
+        "certifications": [
+            "Synthetic training credential in Git"
+        ],
+        "synthetic": true,
+        "filename": "CAND_098.docx"
+    },
+    {
+        "candidate_id": "CAND_099",
+        "name": "Mira Rao",
+        "role": "DevOps Engineer",
+        "experience_years": 5,
+        "skills": [
+            "CI/CD",
+            "Linux",
+            "AWS",
+            "Azure",
+            "Jenkins",
+            "Docker",
+            "Python",
+            "Git",
+            "Kubernetes"
+        ],
+        "education": "M.Tech Computer Science",
+        "company": "Fictional Tech Company 2",
+        "projects": [
+            "Developed a prototype using CI/CD.",
+            "Implemented application features using Linux.",
+            "Tested and documented solutions using AWS."
+        ],
+        "certifications": [
+            "Synthetic training credential in CI/CD"
+        ],
+        "synthetic": true,
+        "filename": "CAND_099.docx"
+    },
+    {
+        "candidate_id": "CAND_100",
+        "name": "Rahul Shah",
+        "role": "DevOps Engineer",
+        "experience_years": 11,
+        "skills": [
+            "Azure",
+            "Git",
+            "CI/CD",
+            "Kubernetes",
+            "AWS",
+            "Docker"
+        ],
+        "education": "M.Sc Data Science",
+        "company": "Fictional Tech Company 12",
+        "projects": [
+            "Developed a prototype using Azure.",
+            "Implemented application features using Git.",
+            "Tested and documented solutions using CI/CD."
+        ],
+        "certifications": [
+            "Synthetic training credential in Azure"
+        ],
+        "synthetic": true,
+        "filename": "CAND_100.txt"
+    }
+]

@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_034
+Name: Kabir Das
+Target Role: Backend Developer
+
+# Professional Summary
+Backend Developer with 7 years of professional experience.
+
+# Technical Skills
+Flask, FastAPI, Python, Docker, Redis, Git, Django
+
+# Work Experience
+Backend Developer at Fictional Tech Company 17
+Total professional experience: 7 years.
+
+# Education
+B.Tech Information Technology
+
+# Projects
+- Developed a prototype using Flask.
+- Implemented application features using FastAPI.
+- Tested and documented solutions using Python.
+
+# Certifications
+- Synthetic training credential in Flask

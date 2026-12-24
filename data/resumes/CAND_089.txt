@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_089
+Name: Mira Shah
+Target Role: Data Engineer
+
+# Professional Summary
+Data Engineer with 10 years of professional experience.
+
+# Technical Skills
+Airflow, AWS, Snowflake, SQL, Databricks, Kafka, Python
+
+# Work Experience
+Data Engineer at Fictional Tech Company 13
+Total professional experience: 10 years.
+
+# Education
+B.Tech Information Technology
+
+# Projects
+- Developed a prototype using Airflow.
+- Implemented application features using AWS.
+- Tested and documented solutions using Snowflake.
+
+# Certifications
+- Synthetic training credential in Airflow

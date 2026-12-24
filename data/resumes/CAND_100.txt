@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_100
+Name: Rahul Shah
+Target Role: DevOps Engineer
+
+# Professional Summary
+DevOps Engineer with 11 years of professional experience.
+
+# Technical Skills
+Azure, Git, CI/CD, Kubernetes, AWS, Docker
+
+# Work Experience
+DevOps Engineer at Fictional Tech Company 12
+Total professional experience: 11 years.
+
+# Education
+M.Sc Data Science
+
+# Projects
+- Developed a prototype using Azure.
+- Implemented application features using Git.
+- Tested and documented solutions using CI/CD.
+
+# Certifications
+- Synthetic training credential in Azure

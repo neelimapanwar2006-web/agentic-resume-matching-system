@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_035
+Name: Isha Rao
+Target Role: Backend Developer
+
+# Professional Summary
+Backend Developer with 7 years of professional experience.
+
+# Technical Skills
+AWS, Flask, Django, Git
+
+# Work Experience
+Backend Developer at Fictional Tech Company 15
+Total professional experience: 7 years.
+
+# Education
+B.Tech Information Technology
+
+# Projects
+- Developed a prototype using AWS.
+- Implemented application features using Flask.
+- Tested and documented solutions using Django.
+
+# Certifications
+- Synthetic training credential in AWS

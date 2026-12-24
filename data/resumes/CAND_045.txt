@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_045
+Name: Mira Singh
+Target Role: Full Stack Developer
+
+# Professional Summary
+Full Stack Developer with 12 years of professional experience.
+
+# Technical Skills
+React, TypeScript, Django, JavaScript, REST API, Node.js, PostgreSQL, MongoDB, Python
+
+# Work Experience
+Full Stack Developer at Fictional Tech Company 4
+Total professional experience: 12 years.
+
+# Education
+Master of Computer Applications
+
+# Projects
+- Developed a prototype using React.
+- Implemented application features using TypeScript.
+- Tested and documented solutions using Django.
+
+# Certifications
+- Synthetic training credential in React

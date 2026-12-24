@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_031
+Name: Aarav Singh
+Target Role: Backend Developer
+
+# Professional Summary
+Backend Developer with 7 years of professional experience.
+
+# Technical Skills
+Flask, AWS, Redis, Docker, REST API, Django, Python, PostgreSQL, FastAPI
+
+# Work Experience
+Backend Developer at Fictional Tech Company 8
+Total professional experience: 7 years.
+
+# Education
+B.Tech Computer Science
+
+# Projects
+- Developed a prototype using Flask.
+- Implemented application features using AWS.
+- Tested and documented solutions using Redis.
+
+# Certifications
+- Synthetic training credential in Flask

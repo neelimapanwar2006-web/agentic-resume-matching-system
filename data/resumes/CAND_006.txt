@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_006
+Name: Priya Sharma
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 3 years of professional experience.
+
+# Technical Skills
+HTML, Jest, REST API, JavaScript, Git
+
+# Work Experience
+Frontend Developer at Fictional Tech Company 9
+Total professional experience: 3 years.
+
+# Education
+B.Tech Information Technology
+
+# Projects
+- Developed a prototype using HTML.
+- Implemented application features using Jest.
+- Tested and documented solutions using REST API.
+
+# Certifications
+- Synthetic training credential in HTML

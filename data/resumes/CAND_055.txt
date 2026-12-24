@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_055
+Name: Mira Verma
+Target Role: Full Stack Developer
+
+# Professional Summary
+Full Stack Developer with 4 years of professional experience.
+
+# Technical Skills
+TypeScript, MongoDB, Docker, Node.js, PostgreSQL, Python, Django, REST API, JavaScript
+
+# Work Experience
+Full Stack Developer at Fictional Tech Company 15
+Total professional experience: 4 years.
+
+# Education
+M.Tech Computer Science
+
+# Projects
+- Developed a prototype using TypeScript.
+- Implemented application features using MongoDB.
+- Tested and documented solutions using Docker.
+
+# Certifications
+- Synthetic training credential in TypeScript

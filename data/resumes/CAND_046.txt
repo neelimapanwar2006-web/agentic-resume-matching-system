@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_046
+Name: Kabir Verma
+Target Role: Full Stack Developer
+
+# Professional Summary
+Full Stack Developer with 9 years of professional experience.
+
+# Technical Skills
+Docker, Node.js, MongoDB, JavaScript, REST API
+
+# Work Experience
+Full Stack Developer at Fictional Tech Company 4
+Total professional experience: 9 years.
+
+# Education
+B.Sc Computer Science
+
+# Projects
+- Developed a prototype using Docker.
+- Implemented application features using Node.js.
+- Tested and documented solutions using MongoDB.
+
+# Certifications
+- Synthetic training credential in Docker

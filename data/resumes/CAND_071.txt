@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_071
+Name: Aarav Sharma
+Target Role: Data Scientist
+
+# Professional Summary
+Data Scientist with 6 years of professional experience.
+
+# Technical Skills
+Power BI, SQL, Tableau, Pandas, NumPy, XGBoost, Scikit-learn, Statistics, Python
+
+# Work Experience
+Data Scientist at Fictional Tech Company 11
+Total professional experience: 6 years.
+
+# Education
+B.Tech Information Technology
+
+# Projects
+- Developed a prototype using Power BI.
+- Implemented application features using SQL.
+- Tested and documented solutions using Tableau.
+
+# Certifications
+- Synthetic training credential in Power BI

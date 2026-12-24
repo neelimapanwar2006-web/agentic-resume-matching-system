@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_020
+Name: Ananya Kapoor
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 8 years of professional experience.
+
+# Technical Skills
+Next.js, TypeScript, React, Jest, Git
+
+# Work Experience
+Frontend Developer at Fictional Tech Company 12
+Total professional experience: 8 years.
+
+# Education
+B.Tech Computer Science
+
+# Projects
+- Developed a prototype using Next.js.
+- Implemented application features using TypeScript.
+- Tested and documented solutions using React.
+
+# Certifications
+- Synthetic training credential in Next.js

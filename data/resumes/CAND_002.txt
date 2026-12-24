@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_002
+Name: Arjun Shah
+Target Role: Frontend Developer
+
+# Professional Summary
+Frontend Developer with 9 years of professional experience.
+
+# Technical Skills
+React, JavaScript, Git, Jest, REST API
+
+# Work Experience
+Frontend Developer at Fictional Tech Company 11
+Total professional experience: 9 years.
+
+# Education
+B.Tech Computer Science
+
+# Projects
+- Developed a prototype using React.
+- Implemented application features using JavaScript.
+- Tested and documented solutions using Git.
+
+# Certifications
+- Synthetic training credential in React

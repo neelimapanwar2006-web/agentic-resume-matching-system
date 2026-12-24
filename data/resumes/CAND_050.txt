@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_050
+Name: Ananya Rao
+Target Role: Full Stack Developer
+
+# Professional Summary
+Full Stack Developer with 2 years of professional experience.
+
+# Technical Skills
+REST API, Node.js, Docker, Django, PostgreSQL, TypeScript, Python, JavaScript, React
+
+# Work Experience
+Full Stack Developer at Fictional Tech Company 9
+Total professional experience: 2 years.
+
+# Education
+B.Tech Computer Science
+
+# Projects
+- Developed a prototype using REST API.
+- Implemented application features using Node.js.
+- Tested and documented solutions using Docker.
+
+# Certifications
+- Synthetic training credential in REST API

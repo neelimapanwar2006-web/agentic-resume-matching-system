@@ -1,0 +1,26 @@
+SYNTHETIC RESUME - FOR TESTING ONLY
+
+Candidate ID: CAND_062
+Name: Aarav Mehta
+Target Role: AI/ML Engineer
+
+# Professional Summary
+AI/ML Engineer with 1 years of professional experience.
+
+# Technical Skills
+Machine Learning, FAISS, RAG, LangChain, LLM
+
+# Work Experience
+AI/ML Engineer at Fictional Tech Company 8
+Total professional experience: 1 years.
+
+# Education
+B.Sc Computer Science
+
+# Projects
+- Developed a prototype using Machine Learning.
+- Implemented application features using FAISS.
+- Tested and documented solutions using RAG.
+
+# Certifications
+- Synthetic training credential in Machine Learning
